@@ -1,0 +1,9 @@
+# Runtime dependencies for the API (used by the Dockerfile).
+# On Linux this pulls the CPU-only PyTorch wheel, which keeps the Docker image small.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+numpy>=1.26
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+httpx>=0.27

@@ -1,0 +1,13 @@
+{
+  "tokenizer": { "vocab_size": 600 },
+  "model": { "block_size": 64, "n_embd": 128, "n_head": 4, "n_layer": 3, "dropout": 0.1 },
+  "data": { "raw_dir": "ai_model/datasets/raw", "processed_dir": "ai_model/datasets/processed", "val_fraction": 0.1 },
+  "training": {
+    "batch_size": 16, "grad_accum_steps": 1, "learning_rate": 0.001, "min_lr": 0.0001,
+    "weight_decay": 0.1, "beta1": 0.9, "beta2": 0.95, "grad_clip": 1.0,
+    "max_iters": 600, "epochs": 0, "warmup_iters": 30,
+    "eval_interval": 100, "eval_iters": 10, "log_interval": 20,
+    "seed": 1337, "device": "auto"
+  },
+  "paths": { "checkpoint_dir": "ai_model/checkpoints" }
+}

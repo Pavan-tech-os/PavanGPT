@@ -1,0 +1,17 @@
+.git
+.gitignore
+.env
+.env.*
+**/__pycache__
+**/*.pyc
+venv
+.venv
+frontend
+tests
+scripts
+deploy
+README.md
+ai_model/checkpoints/*
+!ai_model/checkpoints/.gitkeep
+ai_model/datasets/raw/*
+ai_model/datasets/processed

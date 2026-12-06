@@ -1,0 +1,27 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and data (can be large: host them separately, see README)
+ai_model/checkpoints/*
+!ai_model/checkpoints/.gitkeep
+ai_model/datasets/processed/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+.DS_Store
